@@ -1,0 +1,169 @@
+/* =========================================================
+   PAGE 1 – GLOBAL RESET + BODY + PREMIUM BACKGROUND
+   ========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #f6f8fc, #eef2ff);
+    color: #1f2933;
+    padding: 30px;
+    min-height: 100vh;
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    font-size: 36px;
+    color: #1a4fa3;
+    font-weight: 800;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+h3 {
+    font-size: 20px;
+    color: #0f2a44;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+/* =========================================================
+   PAGE 2 – QUIZ CARD DESIGN (PREMIUM LOOK)
+   ========================================================= */
+
+.card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 22px 25px;
+    margin-bottom: 25px;
+    box-shadow: 
+        0 10px 25px rgba(0, 0, 0, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.6);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 
+        0 18px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* Question number emphasis */
+.card h3 span {
+    color: #2563eb;
+    font-weight: 800;
+}
+
+/* =========================================================
+   PAGE 3 – OPTIONS (RADIO BUTTONS – FIXED & BEAUTIFUL)
+   ========================================================= */
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    margin: 8px 0;
+    border-radius: 10px;
+    background: #f4f7ff;
+    border: 2px solid transparent;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.25s ease;
+}
+
+/* Hide default radio */
+.option input[type="radio"] {
+    accent-color: #2563eb;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+/* Hover effect */
+.option:hover {
+    background: #e9efff;
+    border-color: #c7d2fe;
+}
+
+/* Selected option highlight */
+.option input[type="radio"]:checked + span,
+.option:has(input[type="radio"]:checked) {
+    background: linear-gradient(135deg, #2563eb, #4f46e5);
+    color: #ffffff;
+    font-weight: 600;
+    border-color: #1e40af;
+}
+
+/* =========================================================
+   PAGE 4 – BUTTONS + RESULT PAGE STYLING
+   ========================================================= */
+
+/* Submit Button */
+button {
+    display: block;
+    margin: 40px auto;
+    padding: 14px 40px;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: #ffffff;
+    box-shadow: 0 12px 25px rgba(37, 99, 235, 0.35);
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 35px rgba(37, 99, 235, 0.45);
+}
+
+/* Result Summary Box */
+.result-box {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 30px;
+    max-width: 700px;
+    margin: 30px auto;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+/* Score & percentage */
+.result-box h2 {
+    font-size: 30px;
+    font-weight: 800;
+    color: #1a4fa3;
+    margin-bottom: 15px;
+}
+
+.result-box p {
+    font-size: 18px;
+    margin: 8px 0;
+    font-weight: 500;
+}
+
+/* Correct & Wrong answers */
+.correct {
+    color: #16a34a;
+    font-weight: 700;
+}
+
+.wrong {
+    color: #dc2626;
+    font-weight: 700;
+}
+
+/* Footer spacing */
+.footer-space {
+    height: 40px;
+}

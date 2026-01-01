@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Result</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="result-box">
+    <h2>Quiz Result</h2>
+    <p><strong>Score:</strong> {{ score }} / {{ total }}</p>
+    <p><strong>Percentage:</strong> {{ "%.2f"|format(percentage) }}%</p>
+</div>
+
+<!-- Detailed Result -->
+{% for ans in answers %}
+<div class="card">
+    <h3>{{ loop.index }}. {{ ans.question }}</h3>
+
+    {% if ans.selected == ans.correct %}
+        <p class="correct">✔ Your Answer: {{ ans.selected }}</p>
+    {% else %}
+        <p class="wrong">✘ Your Answer: {{ ans.selected if ans.selected else "Not Answered" }}</p>
+        <p class="correct">✔ Correct Answer: {{ ans.correct }}</p>
+    {% endif %}
+</div>
+{% endfor %}
+
+<div class="footer-space"></div>
+
+</body>
+</html>

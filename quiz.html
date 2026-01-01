@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>Computer Quiz</h1>
+
+<form method="POST">
+
+    {% for i in range(questions|length) %}
+        <div class="card">
+            <h3>{{ i+1 }}. {{ questions[i].q }}</h3>
+
+            {% for opt in questions[i].options %}
+                <label class="option">
+                    <input type="radio" name="q{{ i }}" value="{{ opt }}" required>
+                    {{ opt }}
+                </label>
+            {% endfor %}
+        </div>
+    {% endfor %}
+
+    <button type="submit">Submit Quiz</button>
+</form>
+
+</body>
+</html>
